@@ -17,7 +17,12 @@
   --figure-focus: #2b526e;
   --shadow: rgb(62 51 33 / .22);
   --radius: 6px;
+  --body-font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
   --heading: Georgia, "Noto Serif SC", "Songti SC", "STSong", serif;
+}
+html:lang(zh) {
+  --body-font: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
+  --heading: Georgia, var(--body-font);
 }
 html[data-theme="dark"] {
   color-scheme: dark;
@@ -36,7 +41,7 @@ html[data-theme="dark"] {
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 36px; }
-body { margin: 0; background: var(--background); color: var(--ink); font: 18px/1.62 -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; -webkit-font-smoothing: antialiased; }
+body { margin: 0; background: var(--background); color: var(--ink); font: 18px/1.62 var(--body-font); -webkit-font-smoothing: antialiased; }
 a, button { font: inherit; }
 a { color: inherit; text-decoration: none; }
 button { cursor: pointer; }
@@ -142,6 +147,7 @@ html[data-theme-preference="dark"] .theme-icon-dark { display: block; }
 .paper-figure { display: block; width: 100%; height: 100%; }
 .paper-figure:focus-visible { outline-color: var(--figure-focus); outline-offset: 2px; }
 .paper-body:only-child { grid-column: -2 / -1; }
+.paper-under-review .paper-body { grid-column: 1 / -1; }
 .paper h3 { margin: 0 0 7px; color: var(--ink); font: 600 24px/1.3 var(--heading); letter-spacing: -.012em; }
 .authors, .venue { margin: 4px 0; color: var(--text); font-size: 16px; line-height: 1.55; }
 .venue { color: var(--muted); font-style: normal; }

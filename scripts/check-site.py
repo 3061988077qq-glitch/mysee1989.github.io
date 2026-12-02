@@ -37,6 +37,8 @@ for name in PAGES:
             if url.scheme or url.netloc or not url.path:
                 continue
             path = unquote(url.path)
+            if path == './' and (ROOT / 'index.html').is_file():
+                continue
             if path.startswith('/'):
                 errors.append(f'{name}: absolute path {path} breaks project deployments')
             elif not (ROOT / path).is_file() and path not in known:
@@ -49,9 +51,16 @@ for name in PAGES:
         errors.append(f'{name}: decorative arrow')
 
 papers = (ROOT / 'papers.html').read_text()
-article_pattern = r'<article class="paper">'
-count = len(re.findall(article_pattern, papers))
-if (f'data-zh="{count} 篇研究成果" data-en="{count} publications">{count} 篇研究成果' not in papers):
+article_pattern = r'<article\b[^>]* class="paper(?: [^"]*)?"[^>]*>'
+articles = re.findall(article_pattern, papers)
+count = len(articles)
+review_count = sum('paper-under-review' in article for article in articles)
+expected_zh = f'{count} 篇论著'
+expected_en = f'{count} papers'
+if review_count:
+    expected_zh += f'（含 {review_count} 篇在投）'
+    expected_en += f' ({review_count} under review)'
+if f'data-zh="{expected_zh}" data-en="{expected_en}">{expected_zh}' not in papers:
     errors.append(f'papers.html: the bilingual publication count must match the {count} articles')
 
 groups = re.findall(r'<section class="paper-group" id="(\d{4})">(.*?)</section>', papers, re.S)

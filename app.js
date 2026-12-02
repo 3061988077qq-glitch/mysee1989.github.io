@@ -147,7 +147,7 @@
     });
     const countLabel = publicationsHeader.querySelector('.paper-count');
     countLabel.dataset.zh = `${count} 篇相关论著`;
-    countLabel.dataset.en = `${count} related publications`;
+    countLabel.dataset.en = `${count} related papers`;
   }
 
   document.querySelectorAll('.nav a[data-local-link]').forEach(anchor => {
