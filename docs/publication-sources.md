@@ -1,6 +1,6 @@
 # Publication sources
 
-On 2026-11-04, the [Google Scholar profile of Yong Li](https://scholar.google.com/citations?user=HRBTJYYAAAAJ&hl=en) displayed 62 records. This update adds 20 works (11 in A venues and 9 in B venues), checked against the [final seventh edition of the CCF directory](https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml) and publisher or conference records. The existing 18 entries are retained. Fourteen added entries display the original figures from the published papers, author preprints, or publisher figure assets. The other six entries link to the paper without a thumbnail.
+On 2026-11-04, the [Google Scholar profile of Yong Li](https://scholar.google.com/citations?user=HRBTJYYAAAAJ&hl=en) displayed 62 records. This update adds 20 works (11 in A venues and 9 in B venues), checked against the [final seventh edition of the CCF directory](https://www.ccf.org.cn/Academic_Evaluation/By_category/2026-03-31/870181.shtml) and publisher or conference records. The existing 18 entries are retained. All 20 added works display original figures from the published papers, author preprints, publisher figure assets, or an author’s website. The 2026 section also lists six under-review manuscripts as text entries. They are outside the 20-work selection documented here.
 
 Journal entries use the publisher's issue year where available. Conference entries are full papers in the main program. LEAF is labeled as accepted and links to the NeurIPS conference program. Preprints already represented by a verified publication are included once; preprints without a verified eligible venue, workshops, short papers and venues outside A/B are excluded from this update. For example, the [MER 2025 paper](https://doi.org/10.1145/3746027.3762007) is labeled a short paper by ACM.
 
@@ -44,11 +44,8 @@ Original thumbnail sources
 - SDD-FIQA. [Figure 2](https://openaccess.thecvf.com/content/CVPR2021/papers/Ou_SDD-FIQA_Unsupervised_Face_Image_Quality_Assessment_With_Similarity_Distribution_Distance_CVPR_2021_paper.pdf#page=2)
 - Instance-level false-positive regularization. [Figure 2](https://openaccess.thecvf.com/content/CVPR2021/papers/Xu_Consistent_Instance_False_Positive_Improves_Fairness_in_Face_Recognition_CVPR_2021_paper.pdf#page=3)
 - WSAL. [Figure 2](https://arxiv.org/pdf/2008.08944#page=4)
-
-Original figure pending
-
-- PersonalityLLM
-- Training-Free Controllable Text-Guided Video Editing (TraFrCo)
-- RGCDNet
-- Triplet Contrastive Learning for Multiobject Tracking in Satellite Videos (TCLTracker)
-- Transfer Vision Patterns for Multi-Task Pixel Learning
+- PersonalityLLM. Figure 1 from the published paper. [IEEE record](https://doi.org/10.1109/TAFFC.2026.3684073)
+- TraFrCo. Figure 2, as displayed on the [first author’s website](https://mdswyz.github.io/images/TCSVT_2026.png).
+- RGCDNet. Figure 2 from the published paper. [IEEE record](https://doi.org/10.1109/TGRS.2026.3683370)
+- TCLTracker. Figure 2 from the published paper. [IEEE record](https://doi.org/10.1109/TGRS.2026.3675693)
+- Transfer Vision Patterns. Figure 1 from the [ACM published paper](https://dl.acm.org/doi/epdf/10.1145/3474085.3475501).
